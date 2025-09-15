@@ -4,7 +4,7 @@
 - 🔭 I'm working on Nano-Robot Pest Detection, AI Resume Analyser, and more!
 - 🌱 Currently learning: Jetpack Compose, React Native, Deep Learning
 - 📫 Connect with me: [LinkedIn](https://www.linkedin.com/in/nilabjamitra)
-- ⚡ Fun fact: I build tools to help others land jobs!
+- ⚡ Fun fact: I build tools to in a fun way!
 
 ## 🚀 Skills
 ![Kotlin](https://img.shields.io/badge/Kotlin-blue?logo=kotlin) ![Python](https://img.shields.io/badge/Python-yellow?logo=python) ![Firebase](https://img.shields.io/badge/Firebase-orange?logo=firebase) ![TensorFlow](https://img.shields.io/badge/TensorFlow-orange?logo=tensorflow)
